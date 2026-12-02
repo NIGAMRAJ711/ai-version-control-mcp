@@ -1,0 +1,20 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache & test artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Runtime local storage (generated when running/testing)
+storage/
+
+# Environment variables & secrets
+.env
+.env.*
+
+# macOS
+.DS_Store
